@@ -1,0 +1,81 @@
+/* ==========================================================================
+   InteractUp — Civic Agora Design Tokens
+   Synchronized 1:1 with design/tokens.json (WCAG AA >= 4.5:1 verified)
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Internal reactive palette tokens (consumed by Tailwind v4 @theme inline) */
+  --iu-bg: #FAF7F1;
+  --iu-surface: #FFFFFF;
+  --iu-surface-muted: #F1ECE2;
+  --iu-border: #DED7C8;
+  --iu-text: #111216;
+  --iu-text-muted: #52555E;
+  --iu-accent: #C43E26;
+  --iu-accent-fg: #FFFFFF;
+  --iu-accent-secondary: #176851;
+
+  /* Authoritative CSS Custom Properties */
+  --color-bg: var(--iu-bg);
+  --color-surface: var(--iu-surface);
+  --color-surface-muted: var(--iu-surface-muted);
+  --color-border: var(--iu-border);
+  --color-text: var(--iu-text);
+  --color-text-muted: var(--iu-text-muted);
+  --color-accent: var(--iu-accent);
+  --color-accent-fg: var(--iu-accent-fg);
+  --color-accent-secondary: var(--iu-accent-secondary);
+
+  /* Typography */
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radius & Layout Scale */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+  --container-max: 1280px;
+  --section-y: clamp(4rem, 7vw, 6.5rem);
+  --grid-gap: 24px;
+
+  /* Motion & Elevation */
+  --ease-civic: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+  --duration-slow: 540ms;
+  --shadow-card: 0 1px 2px rgba(17, 18, 22, 0.04), 0 8px 24px -12px rgba(17, 18, 22, 0.08);
+  --shadow-dock: 0 14px 36px -10px rgba(17, 18, 22, 0.16), 0 2px 10px rgba(17, 18, 22, 0.06);
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --iu-bg: #0C0E12;
+  --iu-surface: #14171E;
+  --iu-surface-muted: #1C2029;
+  --iu-border: #2A303D;
+  --iu-text: #F4F1EA;
+  --iu-text-muted: #A3A9B6;
+  --iu-accent: #D4442A;
+  --iu-accent-fg: #FFFFFF;
+  --iu-accent-secondary: #34B88F;
+
+  --color-bg: var(--iu-bg);
+  --color-surface: var(--iu-surface);
+  --color-surface-muted: var(--iu-surface-muted);
+  --color-border: var(--iu-border);
+  --color-text: var(--iu-text);
+  --color-text-muted: var(--iu-text-muted);
+  --color-accent: var(--iu-accent);
+  --color-accent-fg: var(--iu-accent-fg);
+  --color-accent-secondary: var(--iu-accent-secondary);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 28px -12px rgba(0, 0, 0, 0.5);
+  --shadow-dock: 0 16px 40px -8px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.03);
+}

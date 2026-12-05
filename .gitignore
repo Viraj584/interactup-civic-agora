@@ -1,0 +1,21 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python / Voiceover Virtual Environments
+.venv*
+__pycache__/
+*.pyc
+
+# Large Walkthrough Intermediate Media Assets (MP4 hosted on Google Drive / local)
+submission/walkthrough_assets/
+submission/*.mp4
+
+# Vercel & Editor Artifacts
+.vercel
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json
