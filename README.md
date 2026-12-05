@@ -1,5 +1,7 @@
 # InteractUp — Civic Agora Redesign
 
+**Live Site:** https://interactup-civic-agora.vercel.app · **Figma Design System:** https://www.figma.com/design/oBbBRYz2TfarvO3gmxlpl2
+
 An editorial, 3D-spatial reimagining of [interactup.in](https://www.interactup.in) built for the InteractUp Website Innovation Challenge (Round 1) — serving **Students & Young Professionals**, **Colleges & Universities (Deans / IQAC / Placement Cells)**, **Companies & Brand Partners**, and **Campus Chapters & Entrepreneurs**.
 
 ## Highlights

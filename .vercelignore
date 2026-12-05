@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.venv*
+submission
+scripts/walkthrough
+*.mp4
+*.wav
+*.webm
